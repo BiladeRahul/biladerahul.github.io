@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rahul Bilade | Senior Performance Engineer</title>
+<meta content="Rahul Himmatrao Bilade, Senior Performance Engineer with 7+ years of experience in JMeter, load testing, monitoring and performance analysis." name="description"/>
+<meta content="Rahul Himmatrao Bilade" name="author"/>
+<meta content="Rahul Bilade, Performance Testing, JMeter, BlazeMeter, Gatling, Grafana, Dynatrace, AppDynamics, Pune" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<!-- ▼▼▼ SET THIS to your live URL after hosting (used by link previews & search) ▼▼▼ -->
+<meta content="website" property="og:type"/>
+<meta content="Rahul Bilade | Senior Performance Engineer" property="og:title"/>
+<meta content="7+ years in performance testing, JMeter scripting, workload modelling and bottleneck analysis." property="og:description"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Rahul Bilade" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Rahul Bilade | Senior Performance Engineer" name="twitter:title"/>
+<meta content="7+ years in performance testing and engineering." name="twitter:description"/>
+<meta content="#090D15" name="theme-color"/>
+<!-- inline SVG favicon: telemetry dot -->
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090D15'/%3E%3Cpath d='M4 20 L10 20 L13 11 L17 24 L20 16 L24 16 L28 12' fill='none' stroke='%232FD4BD' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" rel="icon"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Himmatrao Bilade","jobTitle":"Senior Performance Engineer","description":"Performance testing and engineering with 7+ years of experience","email":"mailto:rahulbilade@yahoo.in","telephone":"+91-9404831695","address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/biladerahul/"],"knowsAbout":["Apache JMeter","BlazeMeter","Gatling","Grafana","Dynatrace","AppDynamics","Performance Testing"]}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg:#090D15;
+    --bg-2:#0C111C;
+    --surface:#111827;
+    --surface-2:#18212F;
+    --border:#202B3E;
+    --border-bright:#2F3D56;
+    --text:#E8EDF5;
+    --text-dim:#93A2BA;
+    --text-faint:#5C6B84;
+    --cyan:#2FD4BD;
+    --cyan-dim:#1E9E8D;
+    --amber:#F5AC4E;
+    --violet:#A78BFA;
+    --red:#FF6F6F;
+    --glow:rgba(47,212,189,.16);
+    --font-display:'Space Grotesk',system-ui,sans-serif;
+    --font-body:'IBM Plex Sans',system-ui,sans-serif;
+    --font-mono:'IBM Plex Mono',ui-monospace,monospace;
+    --maxw:1120px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* chart-grid ambient background */
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    background-image:
+      linear-gradient(var(--border) 1px,transparent 1px),
+      linear-gradient(90deg,var(--border) 1px,transparent 1px);
+    background-size:56px 56px;
+    opacity:.16;
+    pointer-events:none;
+    z-index:0;
+    -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 0%,transparent 75%);
+            mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 0%,transparent 75%);
+  }
+
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:3px}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;position:relative;z-index:1}
+
+  .mono{font-family:var(--font-mono)}
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--cyan);
+    display:inline-flex;align-items:center;gap:9px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--cyan);opacity:.7}
+  .eyebrow .idx{color:var(--text-faint)}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(9,13,21,.72);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:14px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--font-display);font-weight:600;letter-spacing:-.01em}
+  .brand .dot{
+    width:9px;height:9px;border-radius:50%;background:var(--cyan);
+    box-shadow:0 0 0 0 var(--glow);
+    animation:pulse 2.4s var(--ease) infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(47,212,189,.5)}
+    70%{box-shadow:0 0 0 8px rgba(47,212,189,0)}
+    100%{box-shadow:0 0 0 0 rgba(47,212,189,0)}
+  }
+  .brand .tag{font-family:var(--font-mono);font-size:11px;color:var(--text-faint);letter-spacing:.06em}
+  nav.links{display:flex;gap:28px;font-family:var(--font-mono);font-size:13px}
+  nav.links a{color:var(--text-dim);transition:color .2s var(--ease);position:relative}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--cyan);transition:width .25s var(--ease)}
+  nav.links a:hover{color:var(--text)}
+  nav.links a:hover::after{width:100%}
+  .nav-cta{
+    font-family:var(--font-mono);font-size:13px;font-weight:500;
+    padding:9px 16px;border:1px solid var(--border-bright);border-radius:8px;
+    color:var(--text);transition:all .2s var(--ease);white-space:nowrap;
+  }
+  .nav-cta:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(47,212,189,.06)}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:88px 0 68px;overflow:hidden}
+  #waveform{
+    position:absolute;left:0;right:0;bottom:0;top:0;width:100%;height:100%;
+    z-index:0;opacity:.55;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);
+  }
+  .hero .wrap{position:relative;z-index:2}
+  .status-line{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--font-mono);font-size:12.5px;color:var(--text-dim);
+    border:1px solid var(--border);border-radius:100px;
+    padding:7px 14px 7px 12px;background:rgba(17,24,39,.6);
+    letter-spacing:.03em;
+  }
+  .status-line .live{width:8px;height:8px;border-radius:50%;background:var(--cyan);animation:pulse 2.4s var(--ease) infinite}
+  .status-line b{color:var(--cyan);font-weight:600}
+  .status-line .sep{color:var(--border-bright)}
+
+  h1.name{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:clamp(3rem,9vw,6.4rem);
+    line-height:.94;
+    letter-spacing:-.035em;
+    margin:26px 0 0;
+  }
+  h1.name .surname{color:var(--text-dim);-webkit-text-stroke:0}
+  .role-line{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;
+    margin-top:20px;
+  }
+  .role-line .role{
+    font-family:var(--font-mono);font-size:clamp(1rem,2.4vw,1.35rem);
+    color:var(--cyan);letter-spacing:.02em;
+  }
+  .role-line .exp{font-family:var(--font-mono);font-size:13px;color:var(--text-faint)}
+  .lede{
+    max-width:640px;margin-top:26px;
+    font-size:clamp(1.05rem,2.4vw,1.3rem);line-height:1.55;color:var(--text-dim);
+  }
+  .lede b{color:var(--text);font-weight:500}
+
+  /* metric telemetry tiles */
+  .tiles{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px;
+  }
+  .tile{
+    background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);
+    border:1px solid var(--border);border-radius:14px;
+    padding:18px 18px 16px;position:relative;overflow:hidden;
+    transition:border-color .25s var(--ease),transform .25s var(--ease);
+  }
+  .tile:hover{border-color:var(--border-bright);transform:translateY(-3px)}
+  .tile .t-label{
+    font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--text-faint);display:flex;justify-content:space-between;align-items:center;
+  }
+  .tile .delta{font-size:11px;font-weight:600}
+  .tile.good .delta{color:var(--cyan)}
+  .tile.up .delta{color:var(--amber)}
+  .tile .t-value{
+    font-family:var(--font-display);font-weight:600;
+    font-size:clamp(1.9rem,4.5vw,2.5rem);line-height:1;margin-top:14px;
+    letter-spacing:-.02em;color:var(--text);
+    display:flex;align-items:baseline;gap:3px;
+  }
+  .tile .t-value .unit{font-size:1.1rem;color:var(--text-dim);font-family:var(--font-mono);font-weight:400}
+  .tile .t-desc{font-size:12.5px;color:var(--text-dim);margin-top:9px;line-height:1.45;min-height:2.6em}
+  .tile .spark{position:absolute;right:0;bottom:0;width:100%;height:34px;opacity:.5}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:88px 0;position:relative;z-index:1}
+  .sec-head{margin-bottom:44px;max-width:640px}
+  .sec-head h2{
+    font-family:var(--font-display);font-weight:600;
+    font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.025em;line-height:1.05;margin-top:16px;
+  }
+  .sec-head p{color:var(--text-dim);margin-top:14px;font-size:1.02rem}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:start}
+  .about-body p{color:var(--text-dim);font-size:1.06rem;line-height:1.7}
+  .about-body p + p{margin-top:16px}
+  .about-body strong{color:var(--text);font-weight:600}
+  .about-side{
+    background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;
+    font-family:var(--font-mono);
+  }
+  .about-side .row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--border)}
+  .about-side .row:last-child{border-bottom:none}
+  .about-side .k{color:var(--text-faint);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+  .about-side .v{color:var(--text);font-size:13.5px;text-align:right}
+  .about-side .v.acc{color:var(--cyan)}
+
+  /* skills */
+  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .skill-card{
+    background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 22px 20px;
+    transition:border-color .25s var(--ease);
+  }
+  .skill-card:hover{border-color:var(--border-bright)}
+  .skill-card h3{
+    font-family:var(--font-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--text-dim);font-weight:500;display:flex;align-items:center;gap:10px;margin-bottom:16px;
+  }
+  .skill-card h3 .n{color:var(--cyan);font-size:11px}
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{
+    font-family:var(--font-mono);font-size:12.5px;
+    padding:6px 11px;border-radius:7px;
+    background:var(--surface-2);border:1px solid var(--border);color:var(--text);
+    transition:all .18s var(--ease);
+  }
+  .pill:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  /* experience timeline */
+  .timeline{position:relative;padding-left:0}
+  .job{
+    display:grid;grid-template-columns:200px 1fr;gap:34px;
+    padding:30px 0;border-top:1px solid var(--border);position:relative;
+  }
+  .job:first-child{border-top:none}
+  .job-meta .when{font-family:var(--font-mono);font-size:12.5px;color:var(--cyan);letter-spacing:.02em}
+  .job-meta .place{margin-top:8px;font-family:var(--font-display);font-weight:600;font-size:1.05rem}
+  .job-meta .loc{font-family:var(--font-mono);font-size:12px;color:var(--text-faint);margin-top:4px}
+  .job-body h3{font-family:var(--font-display);font-weight:500;font-size:1.15rem;margin-bottom:14px;color:var(--text)}
+  .job-body ul{list-style:none}
+  .job-body li{position:relative;padding-left:22px;color:var(--text-dim);font-size:.98rem;margin-bottom:12px;line-height:1.6}
+  .job-body li::before{
+    content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;
+    background:var(--cyan);transform:rotate(45deg);opacity:.8;
+  }
+  .job-body li b{color:var(--text);font-weight:600}
+
+  /* projects */
+  .proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .proj{
+    background:var(--surface);border:1px solid var(--border);border-radius:16px;
+    padding:26px 24px;display:flex;flex-direction:column;position:relative;overflow:hidden;
+    transition:border-color .25s var(--ease),transform .25s var(--ease);
+  }
+  .proj:hover{border-color:var(--border-bright);transform:translateY(-3px)}
+  .proj .p-idx{font-family:var(--font-mono);font-size:12px;color:var(--text-faint);letter-spacing:.06em}
+  .proj h3{font-family:var(--font-display);font-weight:600;font-size:1.3rem;margin:12px 0 14px;letter-spacing:-.01em}
+  .proj p{color:var(--text-dim);font-size:.96rem;line-height:1.6;margin-bottom:8px}
+  .proj p b{color:var(--text);font-weight:600}
+  .proj .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+  .proj .tools span{
+    font-family:var(--font-mono);font-size:11px;color:var(--text-dim);
+    padding:4px 8px;border:1px solid var(--border);border-radius:6px;
+  }
+  /* featured build */
+  .proj.featured{grid-column:1/-1;border-color:rgba(167,139,250,.35);background:linear-gradient(120deg,var(--surface) 0%,rgba(167,139,250,.06) 100%)}
+  .proj.featured::before{
+    content:"BUILD";position:absolute;top:20px;right:20px;
+    font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;color:var(--violet);
+    border:1px solid rgba(167,139,250,.4);border-radius:5px;padding:4px 8px;
+  }
+  .proj.featured h3{color:var(--text)}
+  .proj.featured .p-idx{color:var(--violet)}
+  .proj.featured .tools span:hover{border-color:var(--violet)}
+  .proj.featured .flabel{font-family:var(--font-mono);font-size:12px;color:var(--violet);letter-spacing:.04em}
+  .repo-link{
+    display:inline-flex;align-items:center;gap:9px;margin-top:18px;width:fit-content;
+    font-family:var(--font-mono);font-size:13px;font-weight:500;color:var(--violet);
+    padding:9px 15px;border:1px solid rgba(167,139,250,.4);border-radius:9px;
+    transition:all .2s var(--ease);
+  }
+  .repo-link:hover{background:rgba(167,139,250,.1);border-color:var(--violet);transform:translateY(-2px)}
+  .repo-link svg{width:16px;height:16px;fill:currentColor}
+
+  /* awards + certs */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .stack .item{
+    display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--border);align-items:flex-start;
+  }
+  .stack .item:first-child{border-top:none}
+  .stack .item .mk{
+    font-family:var(--font-mono);color:var(--cyan);font-size:13px;flex-shrink:0;margin-top:2px;
+    width:20px;text-align:center;
+  }
+  .stack .item .txt{color:var(--text-dim);font-size:.98rem;line-height:1.55}
+  .stack .item .txt b{color:var(--text);font-weight:600;display:block;margin-bottom:2px;font-family:var(--font-display);font-weight:500}
+  .cert-list .mk{color:var(--amber)}
+
+  .edu{
+    margin-top:22px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px 22px;
+  }
+  .edu .deg{font-family:var(--font-display);font-weight:500;font-size:1.02rem}
+  .edu .sch{font-family:var(--font-mono);font-size:12.5px;color:var(--text-dim);margin-top:6px}
+  .edu .yr{font-family:var(--font-mono);font-size:12.5px;color:var(--cyan);float:right}
+
+  /* contact */
+  .contact{text-align:center;padding:100px 0 40px}
+  .contact h2{
+    font-family:var(--font-display);font-weight:700;
+    font-size:clamp(2.2rem,6vw,4rem);letter-spacing:-.03em;line-height:1;margin:20px 0 0;
+  }
+  .contact h2 .accent{color:var(--cyan)}
+  .contact .sub{color:var(--text-dim);margin-top:20px;font-size:1.1rem;max-width:520px;margin-left:auto;margin-right:auto}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px}
+  .cbtn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--font-mono);font-size:14px;
+    padding:14px 22px;border-radius:10px;border:1px solid var(--border-bright);
+    transition:all .2s var(--ease);
+  }
+  .cbtn.primary{background:var(--cyan);color:#06201C;border-color:var(--cyan);font-weight:600}
+  .cbtn.primary:hover{background:#3fe6cf;box-shadow:0 8px 30px -8px var(--glow);transform:translateY(-2px)}
+  .cbtn.ghost:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+  .cbtn svg{width:16px;height:16px}
+
+  footer.foot{
+    border-top:1px solid var(--border);margin-top:70px;padding:26px 0;
+  }
+  .foot-inner{
+    max-width:var(--maxw);margin:0 auto;padding:0 28px;
+    display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;
+    font-family:var(--font-mono);font-size:12px;color:var(--text-faint);
+  }
+  .foot-inner .status{display:inline-flex;align-items:center;gap:8px;color:var(--text-dim)}
+  .foot-inner .status .live{width:7px;height:7px;border-radius:50%;background:var(--cyan);animation:pulse 2.4s var(--ease) infinite}
+
+  /* reveal on scroll */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:860px){
+    nav.links{display:none}
+    .tiles{grid-template-columns:repeat(2,1fr)}
+    .about-grid{grid-template-columns:1fr;gap:28px}
+    .skills-grid,.proj-grid{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:14px}
+    .job-meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline}
+    .job-meta .place{margin-top:0}
+    .split{grid-template-columns:1fr;gap:36px}
+    section{padding:64px 0}
+    .hero{padding:60px 0 50px}
+  }
+  @media(max-width:460px){
+    .wrap,.nav-inner,.foot-inner{padding-left:20px;padding-right:20px}
+    .tiles{grid-template-columns:1fr 1fr;gap:10px}
+    .tile .t-desc{min-height:auto}
+    .brand .tag{display:none}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+<style>@media(max-width:860px){nav.links{display:flex;overflow-x:auto;gap:15px;padding:10px 20px;max-width:100%;scrollbar-width:thin}.nav-inner{flex-wrap:wrap}.nav-inner nav.links{order:3;width:100%}.nav-cta{margin-left:auto}}.tile .t-value{font-size:clamp(1.5rem,3.4vw,2.4rem)}</style><style>
+/* Certification titles: white, without changing other skill headings */
+#certification-cards .skill-card h3 { color: #FFFFFF; }
+</style></head>
+<body>
+<!-- NAV -->
+<header class="nav">
+<div class="nav-inner">
+<a aria-label="Rahul Bilade home" class="brand" href="#top"><span aria-hidden="true" class="dot"></span> Rahul Bilade <span class="tag">// perf-eng</span></a>
+<nav aria-label="Primary" class="links"><a href="#top">home</a><a href="#about">about</a><a href="#skills">skills</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#certs">education &amp; certifications</a><a href="#contact">contact</a></nav>
+<a class="nav-cta" href="#contact">Get in touch →</a>
+</div>
+</header>
+<!-- HERO -->
+<div id="top"></div>
+<section class="hero">
+<canvas aria-hidden="true" id="waveform"></canvas>
+<div class="wrap">
+<div class="status-line"><span aria-hidden="true" class="live"></span> PERFORMANCE ENGINEERING <span class="sep">·</span> Pune, India</div>
+<h1 class="name">Rahul<br/><span class="surname">Bilade</span></h1>
+<div class="role-line"><span class="role">Senior Performance Engineer</span><span class="exp">// 7+ years · performance testing</span></div>
+<p class="lede">I help teams build <b>reliable, scalable applications</b> through realistic workload modelling, reusable JMeter scripts, proactive monitoring, and evidence-led bottleneck analysis across banking, insurance, biotechnology, and digital platforms.</p><div class="contact-actions" style="justify-content:flex-start;margin-top:26px"><a class="cbtn primary" download="" href="Rahul_Bilade_PT_7YrsExp.pdf">Download Resume ↓</a><a class="cbtn ghost" href="#projects">View Projects</a></div>
+<div class="tiles">
+<div class="tile good">
+<div class="t-label">EXPERIENCE</div>
+<div class="t-value"><span class="count" data-comma="0" data-suffix="+" data-target="7">7+</span></div>
+<div class="t-desc">Years in performance testing</div>
+<svg class="spark" preserveaspectratio="none" viewbox="0 0 120 34"><polyline fill="none" points="0,8 15,10 28,7 42,14 55,12 68,20 82,18 95,26 108,24 120,30" stroke="#2FD4BD" stroke-width="1.6"></polyline></svg>
+</div>
+<div class="tile up">
+<div class="t-label">CONCURRENT USERS</div>
+<div class="t-value"><span class="count" data-comma="1" data-suffix="" data-target="5000">5000</span></div>
+<div class="t-desc">Users tested for core banking and APIs</div>
+<svg class="spark" preserveaspectratio="none" viewbox="0 0 120 34"><polyline fill="none" points="0,26 15,22 28,24 42,16 55,18 68,12 82,14 95,8 108,10 120,6" stroke="#F5AC4E" stroke-width="1.6"></polyline></svg>
+</div>
+<div class="tile good">
+<div class="t-label">BANKING THROUGHPUT</div>
+<div class="t-value"><span class="count" data-comma="0" data-suffix=" TPS" data-target="600">600 TPS</span></div>
+<div class="t-desc">Achieved on Flexcube CBS, API, ISO and MQ tests</div>
+<svg class="spark" preserveaspectratio="none" viewbox="0 0 120 34"><polyline fill="none" points="0,30 15,28 28,24 42,25 55,18 68,20 82,13 95,15 108,9 120,7" stroke="#2FD4BD" stroke-width="1.6"></polyline></svg>
+</div>
+<div class="tile good">
+<div class="t-label">DIGITAL THROUGHPUT</div>
+<div class="t-value"><span class="count" data-comma="0" data-suffix=" TPS" data-target="2000">2000 TPS</span></div>
+<div class="t-desc">Simulated for ZEE5 Android and web applications</div>
+<svg class="spark" preserveaspectratio="none" viewbox="0 0 120 34"><polyline fill="none" points="0,6 15,9 28,8 42,15 55,13 68,21 82,19 95,25 108,28 120,31" stroke="#2FD4BD" stroke-width="1.6"></polyline></svg>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section id="about"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow"><span class="idx">01</span> about</span><h2>Full-lifecycle performance testing, from planning to insights.</h2></div><div class="about-grid"><div class="about-body reveal"><p>Senior Performance Engineer with <strong>7+ years of experience</strong> across requirements analysis, performance test planning, scripting, execution, monitoring, analysis, and reporting.</p><p>Specialized in <strong>Apache JMeter</strong>, modular script design, correlation, parameterization, assertions, Groovy/BeanShell JSR223 scripting, test data management, and dynamic workload modelling. Experienced with HTTP, HTTPS, FTP, TCP, JDBC, REST, SOAP, and ISO message-based systems.</p><p>I translate test results and APM telemetry into actionable findings, while keeping suspected bottlenecks separate from validated root causes.</p><p>My experience spans enterprise and cloud systems across banking, insurance, OTT/media, biotechnology, and government applications. I focus on production-readiness testing, actionable root cause analysis, and collaborating with engineering and DevOps teams to improve scalability and reliability.</p></div><div class="about-side reveal"><div class="row"><span class="k">Role</span><span class="v">Senior Associate QA</span></div><div class="row"><span class="k">Experience</span><span class="v acc">7+ years</span></div><div class="row"><span class="k">Based in</span><span class="v">Pune, India</span></div><div class="row"><span class="k">Domains</span><span class="v">Banking · Insurance<br/>Biotechnology · Media</span></div><div class="row"><span class="k">Specialty</span><span class="v">Load · Stress · Soak<br/>Scalability · RCA</span></div><div class="row"><span class="k">Languages</span><span class="v">English · Hindi · Marathi</span></div></div></div></div></section>
+<!-- SKILLS -->
+<section id="skills"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow"><span class="idx">02</span> technical stack</span><h2>Tools and techniques I use.</h2></div><div class="skills-grid"><div class="skill-card reveal"><h3><span class="n">01</span> Performance &amp; Load</h3><div class="pills"><span class="pill">Apache JMeter</span><span class="pill">BlazeMeter</span><span class="pill">Jenkins</span><span class="pill">Gatling (Basic)</span><span class="pill">Azure Load Testing</span></div></div><div class="skill-card reveal"><h3><span class="n">02</span> APIs &amp; Protocols</h3><div class="pills"><span class="pill">Postman</span><span class="pill">SoapUI</span><span class="pill">REST APIs</span><span class="pill">SOAP APIs</span><span class="pill">HTTP / HTTPS</span><span class="pill">FTP / TCP / JDBC</span><span class="pill">ISO / MQ</span><span class="pill">Swagger API Validation</span></div></div><div class="skill-card reveal"><h3><span class="n">03</span> Monitoring &amp; Profiling</h3><div class="pills"><span class="pill">Grafana</span><span class="pill">InfluxDB</span><span class="pill">Dynatrace</span><span class="pill">AppDynamics</span><span class="pill">Azure Application Insights</span></div></div><div class="skill-card reveal"><h3><span class="n">04</span> Scripting &amp; Test Design</h3><div class="pills"><span class="pill">Groovy / JSR223</span><span class="pill">BeanShell</span><span class="pill">Correlation</span><span class="pill">Parameterization</span><span class="pill">Assertions</span><span class="pill">Timers</span><span class="pill">Preprocessors / Post-processors</span><span class="pill">Workload Modelling</span></div></div><div class="skill-card reveal"><h3><span class="n">05</span> Testing Methodologies</h3><div class="pills"><span class="pill">Load Testing</span><span class="pill">Stress Testing</span><span class="pill">Soak / Endurance</span><span class="pill">Scalability Testing</span><span class="pill">Root Cause Analysis</span><span class="pill">Spike Testing</span><span class="pill">Production Readiness Validation</span></div></div><div class="skill-card reveal"><h3><span class="n">06</span> Engineering &amp; Delivery</h3><div class="pills"><span class="pill">Jenkins</span><span class="pill">Jira</span><span class="pill">Azure DevOps</span><span class="pill">SQL</span><span class="pill">PuTTY</span><span class="pill">WinSCP</span><span class="pill">Windows</span><span class="pill">Linux</span></div></div></div></div></section>
+<!-- EXPERIENCE -->
+<section id="experience"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow"><span class="idx">03</span> experience</span><h2>Professional journey.</h2></div><div class="timeline"><div class="job reveal"><div class="job-meta"><div class="when">Aug 2024 — Present</div><div class="place">Publicis Sapient</div></div><div class="job-body"><h3>Senior Associate QA</h3><ul><li>Designed and executed performance engineering strategies for enterprise web and API systems, including load, stress, spike, and endurance testing.</li><li>Built modular Apache JMeter frameworks using Groovy (JSR223) and reusable test components.</li><li>Investigated bottlenecks with AppDynamics and Azure Application Insights; developed Grafana dashboards and shared actionable performance recommendations with DevOps and engineering teams.</li></ul></div></div><div class="job reveal"><div class="job-meta"><div class="when">Feb 2023 — Aug 2024</div><div class="place">Cognizant Technology Solutions India Pvt. Ltd.</div></div><div class="job-body"><h3>Associate - Projects</h3><ul><li>Designed JMeter and Postman performance scenarios for web applications and APIs, including correlation, parameterization, and realistic workload simulation.</li><li>Performed Swagger API validation and functional testing; investigated response-time and stability issues.</li><li>Collaborated with development teams and tracked defects through Jira.</li></ul></div></div><div class="job reveal"><div class="job-meta"><div class="when">Nov 2019 — Feb 2023</div><div class="place">QualityKiosk Technologies Pvt. Ltd.</div></div><div class="job-body"><h3>Performance Test Engineer</h3><ul><li>Designed workload models for business-critical banking journeys and built reusable JMeter scripts for Web, API, ISO, and MQ systems.</li><li>Executed large-scale load, stress, spike, and endurance tests, including 5,000+ concurrent-user workloads.</li><li>Used AppDynamics, Dynatrace, and Grafana for monitoring and root cause investigation; delivered reports and optimization recommendations.</li></ul></div></div></div></div></section>
+<!-- PROJECTS -->
+<section id="projects"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow"><span class="idx">04</span> projects</span><h2>Selected performance testing engagements.</h2></div><div class="proj-grid"><div class="proj reveal"><span class="p-idx">P·01 — Biotechnology</span><h3>Biotechnology Application</h3><p>Executed load and soak tests to validate stability and reliability under sustained workloads.</p><p>Built Grafana dashboards and automated performance reporting using Dynatrace API data.</p><div class="tools"><span>JMeter</span><span>Grafana</span><span>Dynatrace</span></div></div><div class="proj reveal"><span class="p-idx">P·02 — Insurance</span><h3>AXA Insurance</h3><p>Gathered NFRs and executed Azure Load Testing.</p><p>Monitored system health using Azure Application Insights and tracked defects in Azure DevOps against client SLAs.</p><div class="tools"><span>Azure Load Testing</span><span>App Insights</span><span>Azure DevOps</span></div></div><div class="proj reveal"><span class="p-idx">P·03 — Banking</span><h3>AU Small Finance Bank (Flexcube)</h3><p>Designed JMeter scripts for CBS, APIs, ISO, and MQ messages, achieving <b>600 TPS</b>.</p><p>Performed root cause analysis with AppDynamics and delivered performance recommendations.</p><div class="tools"><span>JMeter</span><span>AppDynamics</span><span>ISO</span><span>MQ</span></div></div><div class="proj reveal"><span class="p-idx">P·04 — Banking</span><h3>Bank of Baroda – Morrisons Territory (Finacle)</h3><p>Executed tests with <b>5,000 concurrent users</b> for CBS and APIs.</p><p>Developed modular JMeter scripts and test-data flows, improving script reusability by <b>30%</b>.</p><div class="tools"><span>JMeter</span><span>CBS</span><span>APIs</span></div></div><div class="proj reveal"><span class="p-idx">P·05 — Media</span><h3>ZEE5</h3><p>Developed JMeter scripts for Android and web applications, simulating <b>2,000 TPS</b>.</p><p>Optimized navigation flows to reduce test failures by <b>15%</b> and improved defect resolution time by <b>20%</b>.</p><div class="tools"><span>JMeter</span><span>Android</span><span>Web</span><span>Jira</span></div></div></div><div class="additional-engagements reveal" style="margin-top:28px"><h3 style="font-family:var(--font-display);font-size:1.15rem;font-weight:600;margin-bottom:12px;color:var(--text)">Additional engagements</h3><ul style="list-style:disc;padding-left:24px;color:var(--text-dim);line-height:1.9"><li>Manulife Insurance Corporation</li><li>Election Commission of India</li><li>HDFC HRMS</li><li>Bank of India</li><li>JioMeet</li></ul></div></div></section>
+<!-- CERTS + AWARDS -->
+<section id="certs"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow"><span class="idx">05</span> education</span><h2>Education &amp; Certifications</h2></div><div class="split"><div><div class="edu reveal"><span class="yr">2014 — 2017</span><div class="deg">Bachelor of Computer Engineering</div><div class="sch">Pune University</div></div><div class="edu reveal"><span class="yr">2011 — 2014</span><div class="deg">Diploma in Computer Engineering</div><div class="sch">MSBTE</div></div></div><div class="about-body reveal"><p>Practical experience with JMeter framework development, scripting, load generation, application monitoring, and performance reporting across enterprise systems.</p></div></div><div class="sec-head reveal" style="margin-top:46px;margin-bottom:18px"><h2>Professional certifications</h2><p>Credentials listed on my LinkedIn profile.</p></div><div class="skills-grid" id="certification-cards"><div class="skill-card reveal"><h3>ISTQB Certified Tester Foundation level</h3><p style="color:var(--text-dim);margin-top:6px">GASQ</p><p style="color:var(--text-dim);margin-top:6px">Issued Mar 2019</p></div><div class="skill-card reveal"><h3>API Test Automation with Postman</h3><p style="color:var(--text-dim);margin-top:6px">TestAutomationU</p><p style="color:var(--text-dim);margin-top:6px">Issued Jan 2022</p></div><div class="skill-card reveal"><h3>Tools and Techniques for Performance and Load Testing</h3><p style="color:var(--text-dim);margin-top:6px">TestAutomationU</p><p style="color:var(--text-dim);margin-top:6px">Issued Jan 2022</p></div><div class="skill-card reveal"><h3>JMeter™ Pro</h3><p style="color:var(--text-dim);margin-top:6px">BlazeMeter University</p><p style="color:var(--text-dim);margin-top:6px">Issued Apr 2020</p></div><div class="skill-card reveal"><h3>JMeter™ Intro</h3><p style="color:var(--text-dim);margin-top:6px">BlazeMeter University</p><p style="color:var(--text-dim);margin-top:6px">Issued Apr 2020</p></div></div></div></section>
+<!-- CONTACT -->
+<section class="contact" id="contact"><div class="wrap"><span class="eyebrow" style="justify-content:center">get in touch</span><h2>Let's make it <span class="accent">fast</span>.</h2><p class="sub">Connect with me to discuss performance testing, engineering, and scalable systems.</p><div class="contact-actions"><a class="cbtn primary" href="mailto:rahulbilade@yahoo.in">rahulbilade@yahoo.in</a><a class="cbtn ghost" href="https://www.linkedin.com/in/biladerahul/" rel="noopener" target="_blank">LinkedIn</a><a class="cbtn ghost" href="tel:+919404831695">+91 94048 31695</a></div></div></section>
+<footer class="foot">
+<div class="foot-inner">
+<span>© 2026 Rahul Bilade — Senior Performance Engineer</span>
+<span class="status">Performance engineering · Pune, India</span>
+</div>
+</footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- reveal on scroll ---- */
+  var revs = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    revs.forEach(function(r){r.classList.add('in')});
+  } else {
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); }
+      });
+    },{threshold:.12});
+    revs.forEach(function(r){ro.observe(r)});
+  }
+
+  /* ---- count-up metrics ---- */
+  function fmt(v, comma){
+    if(comma){ return Math.round(v).toLocaleString('en-US'); }
+    return (v % 1 === 0) ? Math.round(v).toString() : v.toFixed(1);
+  }
+  function animateCount(el){
+    var target = parseFloat(el.getAttribute('data-target'));
+    var suffix = el.getAttribute('data-suffix') || '';
+    var comma  = el.getAttribute('data-comma') === '1';
+    if(reduce){ el.textContent = fmt(target, comma) + suffix; return; }
+    var dur = 1400, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts-start)/dur, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      el.textContent = fmt(target*eased, comma) + suffix;
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = fmt(target, comma) + suffix;
+    }
+    requestAnimationFrame(step);
+  }
+  var counts = document.querySelectorAll('.count');
+  if(reduce || !('IntersectionObserver' in window)){
+    counts.forEach(animateCount);
+  } else {
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateCount(e.target); co.unobserve(e.target); }
+      });
+    },{threshold:.5});
+    counts.forEach(function(c){co.observe(c)});
+  }
+
+  /* ---- live latency waveform (hero background) ---- */
+  var canvas = document.getElementById('waveform');
+  if(canvas){
+    var ctx = canvas.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W, H, pts = [], phase = 0, spikeCd = 0;
+
+    function resize(){
+      var host = canvas.parentElement;
+      W = host.offsetWidth; H = host.offsetHeight;
+      canvas.width = W*dpr; canvas.height = H*dpr;
+      canvas.style.width = W+'px'; canvas.style.height = H+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    var N = 160;
+    var baseY = function(){ return H*0.72; };
+    for(var i=0;i<N;i++){ pts.push(baseY()); }
+
+    function nextVal(){
+      var b = baseY();
+      var jitter = (Math.random()-0.5)*18;
+      var v = b + jitter;
+      if(spikeCd <= 0 && Math.random() < 0.04){
+        v = b - (60 + Math.random()*110); // latency spike upward on screen
+        spikeCd = 12 + Math.floor(Math.random()*20);
+      }
+      spikeCd--;
+      return v;
+    }
+
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      // recompute base positions relative to current height
+      var step = W/(N-1);
+      // grid-ish baseline
+      ctx.strokeStyle = 'rgba(47,212,189,0.9)';
+      ctx.lineWidth = 1.4;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      for(var i=0;i<N;i++){
+        var x = i*step;
+        var y = pts[i];
+        if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+      }
+      // gradient stroke
+      var g = ctx.createLinearGradient(0,0,W,0);
+      g.addColorStop(0,'rgba(47,212,189,0.05)');
+      g.addColorStop(0.5,'rgba(47,212,189,0.9)');
+      g.addColorStop(1,'rgba(167,139,250,0.7)');
+      ctx.strokeStyle = g;
+      ctx.stroke();
+
+      // soft fill under line
+      ctx.lineTo(W,H); ctx.lineTo(0,H); ctx.closePath();
+      var fg = ctx.createLinearGradient(0,H*0.4,0,H);
+      fg.addColorStop(0,'rgba(47,212,189,0.10)');
+      fg.addColorStop(1,'rgba(47,212,189,0)');
+      ctx.fillStyle = fg;
+      ctx.fill();
+
+      // leading dot
+      ctx.beginPath();
+      ctx.arc(W-2, pts[N-1], 3, 0, Math.PI*2);
+      ctx.fillStyle = '#2FD4BD';
+      ctx.fill();
+    }
+
+    var last = 0;
+    function loop(ts){
+      if(ts - last > 90){
+        pts.shift();
+        pts.push(nextVal());
+        last = ts;
+      }
+      draw();
+      raf = requestAnimationFrame(loop);
+    }
+    var raf;
+    if(reduce){
+      // static snapshot
+      for(var k=0;k<N;k++){ pts[k] = nextVal(); }
+      draw();
+    } else {
+      raf = requestAnimationFrame(loop);
+    }
+  }
+})();
+</script>
+</body>
+</html>
